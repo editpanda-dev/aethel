@@ -1,0 +1,17 @@
+{
+  "name": "aethel",
+  "private": true,
+  "version": "1.0.0",
+  "description": "PROJECT AETHEL: The Unwritten Realm — 발드헤임 변경령 오픈월드 RPG",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @aethel/server --filter @aethel/client dev",
+    "dev:server": "pnpm --filter @aethel/server dev",
+    "dev:client": "pnpm --filter @aethel/client dev",
+    "build": "pnpm --filter @aethel/server build && pnpm --filter @aethel/client build",
+    "start": "pnpm --filter @aethel/server start",
+    "test": "pnpm --filter @aethel/server test",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": { "node": ">=20" }
+}
